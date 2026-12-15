@@ -271,6 +271,15 @@ export default function AdminDashboard() {
             Sign Out
           </button>
 
+
+<button
+  onClick={() => router.push("/admin/sales-intelligence")}
+  className="w-full rounded-lg px-4 py-3 text-left text-gray-300 hover:bg-white/10 hover:text-white"
+>
+  AI Sales Intelligence
+</button>
+
+
         </div>
 
       </aside>

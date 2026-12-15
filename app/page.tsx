@@ -1,4 +1,4 @@
-
+import PerformanceStats from "./PerformanceStats";
 export default function Home() {
   
 
@@ -308,10 +308,10 @@ src="/images/portfolio/owaitu-safaris/brand-logo.webp"
   </div>
 </section>
 
+{/* PERFORMANCE STATISTICS */}
+<PerformanceStats />
 
-      
 {/* PORTFOLIO SECTION */}
-
 <section
   id="portfolio"
   className="bg-[#F5F1E9] px-6 md:px-16 py-24"
