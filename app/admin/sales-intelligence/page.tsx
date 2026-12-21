@@ -390,6 +390,31 @@ export default function SalesIntelligencePage() {
           </p>
         </div>
 
+{/* GMAIL INTEGRATION */}
+<section className="mb-8 rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
+  <h2 className="text-xl font-bold">Gmail Integration</h2>
+
+  <p className="mt-2 text-sm text-gray-600">
+    Connect your Gmail accounts to manage business communication.
+  </p>
+
+  <div className="mt-5 flex flex-wrap gap-4">
+    <a
+      href="/api/gmail/connect?account=personal"
+      className="rounded-lg bg-[#171717] px-5 py-3 text-sm font-semibold text-white hover:bg-gray-700"
+    >
+      Connect Personal Gmail
+    </a>
+
+    <a
+      href="/api/gmail/connect?account=business"
+      className="rounded-lg bg-[#C58A45] px-5 py-3 text-sm font-semibold text-white hover:bg-[#AD7535]"
+    >
+      Connect Business Gmail
+    </a>
+  </div>
+</section>
+
         {/* GLOBAL DISCOVERY */}
         <section className="mb-8 rounded-xl border border-[#C58A45]/30 bg-white p-6 shadow-sm">
           <div className="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">

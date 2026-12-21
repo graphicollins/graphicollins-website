@@ -10,7 +10,6 @@ import {
   randomBytes,
 } from "crypto";
 
-
 function verifyState(state: string) {
   const secret = process.env.GMAIL_OAUTH_STATE_SECRET;
 

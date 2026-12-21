@@ -4,8 +4,12 @@ import { google } from "googleapis";
 import { createClient } from "@/lib/supabase_server";
 import { createHmac } from "crypto";
 
+
 export async function GET(request: Request) {
   try {
+ 
+
+
     const supabase = await createClient();
 
     const {
