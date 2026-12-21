@@ -166,9 +166,9 @@ export async function GET(request: Request) {
 console.log("Gmail account returned by Google:", profile.email);
 
     const expectedEmail =
-      stateData.account === "personal"
-        ? "collinsnelson968@gmail.com"
-        : "graphicollins@gmail.com";
+  stateData.account === "personal"
+    ? "collinsnelson968@gmail.com"
+    : "graphiccollins@gmail.com";
 
     console.log("OAuth account type:", stateData.account);
 console.log("Expected email:", JSON.stringify(expectedEmail));
